@@ -61,7 +61,7 @@ if($mattino < 25 && $pranzo < 25){
 }else if($mattino < 75 && $pranzo < 75){
 	echo "🌦 Oggi è piuttosto rischioso. Decidi tu.☂️\n";
 }else{
-	echo "⛈ Vai in macchina, va la.\🚗n";
+	echo "⛈ Vai in macchina, va la.🚗\n";
 }
 
 
