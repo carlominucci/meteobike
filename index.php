@@ -42,15 +42,15 @@ $speedpranzo=($data['hourly']['wind_speed_10m'][14]) + $data['wind_speed_10m']['
 
 echo "Meteo bike<br /><br />\n";
 echo "Mattino: 💧"
-    . $mattino . "% - "
-    . $mmmattino . " mm 💨"
-    . $ventomattino . "° - "
+    . $mattino . "% "
+    . $mmmattino . " mm - 💨"
+    . $ventomattino . "° "
     . "<img src=\"vento.png\" alt=\"vento\" style=\"transform:rotate(" . $ventomattino . "deg);\" />"
     . $speedmattino . " m/s<br />\n";
 echo "Pranzo:  💧"
-    . $pranzo . "% - "
-    . $mmpranzo . " mm 💨"
-    . $ventopranzo . "° - "
+    . $pranzo . "% "
+    . $mmpranzo . " mm - 💨"
+    . $ventopranzo . "° "
     . "<img src=\"vento.png\" alt=\"vento\" style=\"transform:rotate(" . $ventopranzo . "deg);\" />"
     . $speedpranzo . " m/s<br /><br />\n";
 
